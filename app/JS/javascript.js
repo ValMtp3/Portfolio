@@ -18,7 +18,7 @@ document
 // Sélectionnez tous les liens d'ancre
 const anchorLinks = document.querySelectorAll('a[href^="#"]');
 
-// Hauteur de la barre de navigation (remplacez par la hauteur réelle de votre barre de navigation)
+// Hauteur de la barre de navigation
 const navbarHeight = 120;
 
 anchorLinks.forEach(link => {
